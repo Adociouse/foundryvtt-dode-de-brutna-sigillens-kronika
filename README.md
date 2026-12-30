@@ -45,17 +45,15 @@ Five acts, built one adventure at a time — each one is only marked done once i
 
 ## Getting started
 
-**Prerequisite:** Foundry VTT v14 or later, with the `drakar-och-demoner-expert` system installed.
+**Prerequisite:** Foundry VTT v14 or later, with the [`drakar-och-demoner-expert`](https://github.com/Adociouse/foundryvtt-drakar-och-demoner-expert) system installed.
 
-1. **Get the module.** Clone this repo directly into your Foundry data folder's `modules/` directory:
+1. **Install the module.** In Foundry, choose **Add-on Modules → Install Module**, paste this link into **Manifest URL** and click **Install**:
 
-   ```bash
-   git clone https://github.com/Adociouse/foundryvtt-dode-de-brutna-sigillens-kronika.git de-brutna-sigillens-kronika
+   ```
+   https://raw.githubusercontent.com/Adociouse/foundryvtt-dode-de-brutna-sigillens-kronika/main/module.json
    ```
 
-   The folder must be named exactly `de-brutna-sigillens-kronika` (matching the module id in `module.json`), or Foundry won't find it. You can see where your `modules/` folder is via Foundry's own **Configuration → User Data Path**.
-
-   *Alternatively:* download this repo as a ZIP and unpack it in the same place. No build step is needed to play — `npm install` is only needed if you plan to rebuild the compendium pack yourself (see below).
+   The download is about 105 MB. To work on the module instead, clone this repo into your `modules/` folder as `de-brutna-sigillens-kronika`; the folder name must match the module id.
 
 2. **Enable the module** in your world's **Game Settings → Manage Modules**, alongside the `drakar-och-demoner-expert` system.
 
