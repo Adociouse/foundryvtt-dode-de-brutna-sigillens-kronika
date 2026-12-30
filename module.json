@@ -1,0 +1,49 @@
+{
+  "id": "de-brutna-sigillens-kronika",
+  "title": "De brutna sigillens krönika",
+  "description": "Kampanjmodul för Drakar och Demoner Expert. En sammanhängande kampanj i fem akter baserad på de klassiska äventyrsmodulerna — med egna övergångskrokar, kanonrevideringar och SL-guider. Kräver systemet drakar-och-demoner-expert.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "Johan Hagström",
+      "url": "https://github.com/Adociouse"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "drakar-och-demoner-expert",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.1.0"
+        }
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "adventures",
+      "label": "De brutna sigillens krönika — Äventyr (SL)",
+      "path": "packs/adventures",
+      "type": "Adventure",
+      "system": "drakar-och-demoner-expert",
+      "ownership": { "PLAYER": "NONE", "ASSISTANT": "OWNER" }
+    }
+  ],
+  "flags": {
+    "de-brutna-sigillens-kronika": {
+      "kampanjAkter": 5,
+      "system": "dode-expert-1991",
+      "canon": "opinionated"
+    }
+  },
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "url": "https://github.com/Adociouse/foundryvtt-dode-de-brutna-sigillens-kronika",
+  "manifest": "https://raw.githubusercontent.com/Adociouse/foundryvtt-dode-de-brutna-sigillens-kronika/main/module.json",
+  "download": "https://github.com/Adociouse/foundryvtt-dode-de-brutna-sigillens-kronika/releases/latest/download/de-brutna-sigillens-kronika.zip",
+  "license": "CC-BY-SA-4.0",
+  "readme": "README.md"
+}

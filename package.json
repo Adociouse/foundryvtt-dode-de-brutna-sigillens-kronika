@@ -1,0 +1,13 @@
+{
+  "name": "de-brutna-sigillens-kronika",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Byggverktyg för kompendiepaketen i kampanjmodulen De brutna sigillens krönika. Modulen i sig kräver ingen build.",
+  "scripts": {
+    "packs:unpack": "node scripts/build/unpack-all.mjs",
+    "packs:pack": "node scripts/build/pack-all.mjs"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^1.1.0"
+  }
+}

@@ -1,0 +1,6 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Compiled LevelDB files must stay byte-exact, also on Windows
+packs/*/* -text
+packs/*/_source/*.json text
